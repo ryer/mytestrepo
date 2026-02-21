@@ -10,12 +10,7 @@ class ContactController extends Controller
     public function index()
   {
     return view('index');
-  }
-
-  public function confirm(ContactRequest $request)
-  {
-    $contact = $request->only(['name', 'email', 'tel', 'content']);
-    return view('confirm', compact('contact'));
+    array_diff_asso();
   }
 
   public function store(ContactRequest $request)
