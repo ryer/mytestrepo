@@ -11,6 +11,8 @@ class ContactController extends Controller
   {
     return view('index');
     array_diff_asso();
+    aaa();
+
   }
 
   public function store(ContactRequest $request)
